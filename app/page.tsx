@@ -453,7 +453,7 @@ export default function NekomataGuide() {
                 title: "マタタビの杜",
                 desc: "錬金術 × アート のセッション。ヒーリング、瞑想、占いなどを通して、自分らしさや可能性と出会うための時間をご提供しています。",
                 cta: "マタタビの杜を見る",
-                url: "https://tomo22.vercel.app/",
+                url: "https://matatabi-mori.com/",
                 accent: "#5FD4D6",
               },
               {
@@ -597,7 +597,7 @@ export default function NekomataGuide() {
 
           <nav aria-label="フッターリンク" className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm">
             <a
-              href="https://tomo22.vercel.app/"
+              href="https://matatabi-mori.com/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[#EDE7F6]/60 hover:text-[#5FD4D6] transition-colors"
